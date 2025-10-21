@@ -1,0 +1,15 @@
+node_modules
+dist
+.env
+*.log
+.DS_Store
+uploads
+videos
+thumbnails
+*.mp4
+*.m3u8
+*.ts
+!*.ts
+*.ts
+!apps/**/*.ts
+!libs/**/*.ts
